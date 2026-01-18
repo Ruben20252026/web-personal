@@ -1,0 +1,6 @@
+site_name: Proyecto de Rubén Moreno Martínez
+site_url: https://Ruben20252026.github.io/web-personal/
+theme:
+  name: material
+nav:
+  - Inicio: index.md
