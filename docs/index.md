@@ -1,17 +1,10 @@
-# Welcome to MkDocs
+# HOLA A TODOS...
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Me llamo Rubén Moreno Martínez y soy un estudiante del ciclo formativo "Desarrollo de Aplicaciones Web" en el instituto del IES Los Albares de Cieza.
 
-## Commands
+Estos son los datos sobre los que te voy a decir sobre mi:
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+1. Una presentación sobre quién soy y que estudios tengo.
+2. Una formación y tecnologías que estoy aprendiendo a manejar.
+3. Unos proyectos en los que estoy de desarrolo.
+4. Mis contactos por si estas interesado en mí.
